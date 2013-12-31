@@ -38,7 +38,9 @@ There are several filters to define the best strategy of variant selection. It i
 
 ### BiERapp outputs:
    - **Summary**.
-     - Global statistics:
-     - Graphical representation for consequence type.
+     - Global statistics: frequencies about number of variants, indels, snps, biallelic, multiallelic, transitions, transversions, % PASS, Ti/Tv Ratio and average quality.
+     - Graphical representation for different [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). 
+
+(images/summary.png)
    - **Variants and effects**: detected variants and its effects for all samples. 
    - **Genome viewer**: selected variants can be visualized from this genome browser
