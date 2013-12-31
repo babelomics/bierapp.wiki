@@ -55,7 +55,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 ![variant info](images/variant_info.png)
      - _Effect information_.
 
-![effect info](images/effect_info.png)
+![effect info](images/variant_effect.png)
    - **Genome viewer**. Selected variants can be visualized from our genome browser:
 
 ![genome viewer](images/genome_viewer.png)
