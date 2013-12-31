@@ -5,6 +5,8 @@ To create a new account, you only have to click **sign in**. It will appear a ne
 (images/registering.png)
 
 ### **User interface functionality**
+On the top of home page, there are two information options about BiERapp: _documentation_ and _tutorial_.  
+After logging in, job names can be visualized on the right of main page and clicking each of them, it is possible to know its variant results.
 
 (images/funcionality.png)
 
