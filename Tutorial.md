@@ -36,8 +36,6 @@ There are several filters to define the best strategy of variant selection. It i
 
 ![samples](images/samples.png)
  - **Control**. This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/):
-
-![control](images/control.png)
  - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). 
 
 
