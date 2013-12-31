@@ -1,5 +1,3 @@
-# 1000 Genomes example
-
 **BierApp** includes an example based on 1000 Genomes data.
 
 We generate a synthetic family consisting of 4 people: father (id: NA19661), mother (id: NA19660) are (id: NA19685) and daughter (id: NA19600). The first 3 people come from **m008 trio** in 1000 Genomes data.
@@ -10,7 +8,7 @@ A multi-sample VCF file was prepared and 1000 variants of the family  were rando
  
 Mother, father and  son are unaffected. Daughter is affected, so it was included a mutation  for her: TC / C in the position  chr11: 61724448 (this deletion is causing a frame-shift).
 
-![ped](wiki/ped.png)
+![ped file](wiki/ped.png)
 
 
 ## BierApp input:
