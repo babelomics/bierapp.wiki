@@ -8,7 +8,7 @@ A multi-sample VCF file was prepared and 1000 variants of the family  were rando
  
 Mother, father and  son are unaffected. Daughter is affected, so it was included a mutation  for her: TC / C in the position  chr11: 61724448 (this deletion is causing a frame-shift).
 
-![ped file](wiki/ped.png)
+![ped file](wiki/images/ped.png)
 
 
 ## BierApp input:
