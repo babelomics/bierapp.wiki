@@ -51,7 +51,7 @@ There are several filters to define the best strategy of variant selection. It i
      - _Variant information_. BiERApp shows detailed information for each variant: controls [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency), SNP id, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html),....   
 Clicking  drop down buttons, it is possible order this information for any of this variables and adding  information for new variables. 
 ![variant info](images/variant_info.png)
-     - _Effect information_.
+     - _Effect information_ for each variant:
 
 ![effect info](images/variant_effect.png)
    - **Genome viewer**. Selected variants can be visualized from our genome browser:
