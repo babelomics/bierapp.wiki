@@ -1,9 +1,7 @@
 This section explains how to use  main tasks for BiERapp:
 
 ### **Upload & manage**
-The **input** is a VCF file: individual VCF file for only one sample or multisample VCF file for several samples (families or group of cases /controls). 
-
-[More information about Variant Calling Format.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
+The **input** is a **VCF file**: individual VCF file for only one sample or multisample VCF file for several samples (families or group of cases /controls). [More information about Variant Calling Format.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
 ###
 
 
