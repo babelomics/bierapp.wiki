@@ -15,8 +15,8 @@ The **input** is a **VCF file**: individual VCF file for only one sample or mult
 
 ### Filtering options:
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
-   - **Region**. Some examples: 
-     -**Only one chromosomal region**: 1:1-10000000  
+ - **Region**. Some examples: 
+  -**Only one chromosomal region**: 1:1-10000000  
      -**Several regions** (separated by comma):  1:1-10000000, 2:1-10000000  
      -**Some chromosomes**: 4,5,8 
    - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
