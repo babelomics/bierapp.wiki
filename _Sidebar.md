@@ -1,1 +1,1 @@
-* [[Tutorial]]
+* [[1000-Genomes-example]]
