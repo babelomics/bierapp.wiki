@@ -1,6 +1,6 @@
 **BierApp** includes an example based on 1000 Genomes data.
 
-We generate a synthetic family consisting of 4 people: father (id: NA19661), mother (id: NA19660) are (id: NA19685) and daughter (id: NA19600). The first 3 people come from **m008 trio** in 1000 Genomes data.
+We generate a synthetic family consisting of 4 people: **father** (id: NA19661), **mother** (id: NA19660) **son** (id: NA19685) and **daughter** (id: NA19600). The first 3 people come from _m008 trio_ in 1000 Genomes data.
 
 It was created a VCF file for daughter  including variants of X chromosome from the mother and the rest of chromosomes, the father and mother provided randomly 50% of the variants.
 
