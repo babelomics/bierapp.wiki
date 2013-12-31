@@ -1,2 +1,11 @@
-This section explains how to use  basic tasks for BierApp:
+This section explains how to use  main tasks for BierApp:
+
+### **Upload & manage**
+
+###
+
+
+
+
+
 
