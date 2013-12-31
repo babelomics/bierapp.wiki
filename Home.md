@@ -19,7 +19,8 @@ Recent advances in high-throughput sequencing technologies have made it possible
 Most of the available tools cover the primary analysis (QC, alignment, and variant calling) that ends up in a list of variants found in sequencing experiments (VCF file) that can be annotated with different programs (ANNOVAR, [VARIANT](http://variant.babelomics.org), VAAST, etc.) **BiERapp** fills the gap that leads from the properly annotated VCF file to the final candidate gene. 
 
 ## Tutorial
-In the [Tutorial](wiki/tutorial) you will learn how to use BierApp web application. Tutorial covers main functionality such as:
+In the [Tutorial](wiki/tutorial) you will learn how to use BierApp web application. Tutorial covers main functionalities such as:
 * creating an account
 * user interface functionality
-* ...
+* BiERapp inputs and outputs
+* filtering options
