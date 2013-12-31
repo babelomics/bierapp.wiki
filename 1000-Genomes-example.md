@@ -1,4 +1,4 @@
-**BierApp** includes an example based on 1000 Genomes data.
+**BiERapp** includes an example based on 1000 Genomes data.
 
 We generate a synthetic family consisting of 4 people: **father** (id: NA19661), **mother** (id: NA19660),  **son** (id: NA19685) and **daughter** (id: NA19600). The first 3 people come from _m008 trio_ in 1000 Genomes data.
 
@@ -11,15 +11,15 @@ Mother, father and  son are unaffected. Daughter is affected, so it was included
 
 ![ped file](images/ped.png)
 
-###  BierApp input:
+###  BiERapp input:
 A multi-sample VCF file.
 
 ### Two steps:
-   - Uploading multi-sample VCF file in BierApp.
+   - Uploading multi-sample VCF file in BiERapp.
    - After visualizing initial results you can use different filtering options to refine your variant selection strategy.  
 
 
-### BierApp outputs:
+### BiERapp outputs:
    - **Summary**: global statistics and a graphical representation for consequence type.
    - **Variants and effects**: detected variants and its effects for all samples. 
    - **Genome viewer**: selected variants can be visualized from this genome browser
