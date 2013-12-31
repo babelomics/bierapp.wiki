@@ -11,7 +11,11 @@ BierApp has been designed with these goals in mind:
 
 * 100% web-based using open standards such as HTML5 and SVG. No plugins or other technologies such as Flash or Java Applets are needed
 
-## Why BierApp
+## Why BiERapp
+
+Recent advances in high-throughput sequencing technologies have made it possible to sequence whole genomes at unprecedented speeds and low costs. In particular, targeted sequencing of exomes has been extensively and successfully used to discover disease genes in Mendelian disorders or in cancer. However, with more than 30,000 variants found per exome, finding disease genes, even in cases of large and informative pedigrees, is a cumbersome, time-consuming task with a non-negligible artisanal component.
+
+Most of the available tools cover the primary analysis (QC, alignment, and variant calling) that ends up in a list of variants found in sequencing experiments (VCF file) that can be annotated with different programs (ANNOVAR, VARIANT, VAAST, etc.) **BiERapp** fills the gap that leads from the properly annotated VCF file to the final candidate gene. 
 
 ## Tutorial
 In the [Tutorial](wiki/tutorial) you will learn how to use BierApp web application. Tutorial covers main functionality such as:
