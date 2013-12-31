@@ -11,18 +11,17 @@ A multi-sample VCF file was prepared and 1000 variants of the family  were rando
 Mother, father and  son are unaffected. Daughter is affected, so it was included a mutation  for her: TC / C in the position  chr11: 61724448 (this deletion is causing a frame-shift).
 
 ![ped](wiki/ped.png)
-\\
-\\
 
-===BierApp input:===
+
+## BierApp input:
 A multi-sample VCF file.
 
-===Two steps:===
+## Two steps:
    - Uploading multi-sample VCF file in BierApp.
    - After visualizing initial results you can use different filtering options to refine your variant selection strategy.  
 
 
-===BierApp outputs:===
+## BierApp outputs:
    - **Summary**: global statistics and a graphical representation for consequence type.
    - **Variants and effects**: detected variants and its effects for all samples. 
    - **Genome viewer**: selected variants can be visualized from this genome browser
