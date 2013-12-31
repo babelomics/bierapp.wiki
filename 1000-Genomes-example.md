@@ -1,12 +1,12 @@
 **BiERapp** includes an example based on 1000 Genomes data.
 
-We generate a synthetic family consisting of 4 people: **father** (id: NA19661), **mother** (id: NA19660),  **son** (id: NA19685) and **daughter** (id: NA19600). The first 3 people come from _m008 trio_ in 1000 Genomes data.
+  - We generate a synthetic family consisting of 4 people: **father** (id: NA19661), **mother** (id: NA19660),  **son** (id: NA19685) and **daughter** (id: NA19600). The first 3 people come from _m008 trio_ in 1000 Genomes data.
 
-It was created a VCF file for daughter  including variants of X chromosome from the mother and the rest of chromosomes, the father and mother provided randomly 50% of the variants.
+  - It was created a VCF file for daughter  including variants of X chromosome from the mother and the rest of chromosomes, the father and mother provided randomly 50% of the variants.
 
-A multi-sample VCF file was prepared and 1000 variants of the family  were randomly selected.
+   - A multi-sample VCF file was prepared and 1000 variants of the family  were randomly selected.
  
-Mother, father and  son are unaffected. Daughter is affected, so it was included a mutation  for her: TC / C in the position  chr11: 61724448 (this deletion is causing a frame-shift).
+   - Mother, father and  son are unaffected. Daughter is affected, so it was included a mutation  for her: TC / C in the position  chr11: 61724448 (this deletion is causing a frame-shift).
 
 
 ![ped file](images/ped.png)
