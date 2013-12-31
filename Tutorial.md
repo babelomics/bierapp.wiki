@@ -20,7 +20,7 @@ There are several filters to define the best strategy of variant selection. It i
  - **Region**. Several possibilities to define a region:
    - _Only one chromosomal region_: 1:1-10000000  
    - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
-   - _Some chromosomes_: 4,5,8 
+   - _Some chromosomes_(separated by comma): 4,5,8 
  - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
  - **Stats**. This filter shows several ways of selecting by _allele frequency, genotype frequency, number of mendelian errors, presence of indel, % cases or control for dominant/recessive inheritance_.  BiERapp also manages efficiently missing values. 
 
