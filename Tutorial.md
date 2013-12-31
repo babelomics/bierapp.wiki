@@ -2,13 +2,13 @@ This section explains how to use  main tasks for BiERapp:
 ### **Creating an account**
 To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill some fields:  
 
-(images/registering.png)
+![registering](images/registering.png)
 
 ### **User interface functionality**
 On the top of home page, there are two information options about BiERapp: _documentation_ and _tutorial_.  
 After logging in, job names can be visualized on the right of main page and clicking each of them, it is possible to know its variant results.
 
-(images/funcionality.png)
+![functionality](images/funcionality.png)
 
 ### **Upload & manage**
 The **input** is a **VCF file**: individual VCF file for only one sample or multisample VCF file for several samples (families or group of cases /controls). [More information about Variant Calling Format.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
@@ -23,7 +23,7 @@ The **input** is a **VCF file**: individual VCF file for only one sample or mult
 ### Filtering options:
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
 
-(images/filters.png)
+![filters](images/filters.png)
  - **Region**. Several possibilities to define a region:
    - _Only one chromosomal region_: 1:1-10000000  
    - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
@@ -31,13 +31,13 @@ There are several filters to define the best strategy of variant selection. It i
  - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
  - **Stats**. This filter shows several ways of selecting by _allele frequency, genotype frequency, number of mendelian errors, presence of indel, % cases or control for dominant/recessive inheritance_.  BiERapp also manages efficiently _missing values_. 
 
-(images/stats.png)
+![stats](images/stats.png)
  - **Samples**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. We only have to select the possible genotypes for each sample:
 
-(images/samples.png)
+![samples](images/samples.png)
  - **Control**. This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/):
 
-(images/control.png)
+![control](images/control.png)
  - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). 
 
 
@@ -48,14 +48,14 @@ There are several filters to define the best strategy of variant selection. It i
      - _Global statistics_: frequencies about number of variants, indels, snps, biallelic, multiallelic, transitions, transversions, % PASS, Ti/Tv Ratio and average quality.
      - _Graphical representation_ for different [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). 
 
-(images/summary.png)
+![summary](images/summary.png)
    - **Variants and effects**. Detected variants and its effects for all samples. 
      - _Variant information_. BiERApp shows detailed information for each variant: controls [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency), SNP id, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html),....   
 Clicking  drop down buttons, it is possible order this information for any of this variables and adding  information for new variables. 
-(images/variant_info.png)
+![variant info](images/variant_info.png)
      - _Effect information_.
 
-(images/effect_info.png)
+![effect info](images/effect_info.png)
    - **Genome viewer**. Selected variants can be visualized from our genome browser:
 
-(images/genome_viewer.png)
+![genome viewer](images/genome_viewer.png)
