@@ -4,8 +4,6 @@ Welcome to the **BiERapp** wiki!
 
 **BiERapp** is an open source tool based on HTML5 and javascript. The application has been developed in javascript with the Ext JS framework. The Front-end has been developed using the Bootstrap framework. BIERapp uses a fast and optimized indexing and annotating system based in Sqlite for queries. All the filtering operations are carried out locally, in the user’s browser. The relevant information on genes, variants, features, etc. used for the prioritization is remotely stored (and keep updated) in [CellBase](http://wiki.opencb.org/projects/cloud/doku.php?id=cellbase:overview) and is provided through highly efficient web services. 
 
-BierApp is implemented using 
-
 ## Goals
 BierApp has been designed with these goals in mind:
 
