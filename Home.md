@@ -1,4 +1,6 @@
-Welcome to the **BierApp** wiki!
+Welcome to the **BiERapp** wiki!
+
+**BiERapp** is an interactive web application for assisting in gene prioritization in whole exome sequencing (WES) experiments. **BIERapp** uploads standard VCF formats and provides different filtering options for the variants based on known population frequencies, predicted pathologic effect, consequence types, etc. Its most interesting feature is an intuitive filter that allows reproducing any familiar pedigree with any inheritance model (including incomplete penetrance) and facilitates the selection of variants (and genes with deleterious variants) segregating along the family. Also case-control or sporadic _de novo_ mutational diseases can be analysed in this framework. **BIERapp** also manages efficiently missing values.
 
 BierApp is a web-based 
 
