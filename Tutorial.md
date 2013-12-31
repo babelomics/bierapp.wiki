@@ -1,10 +1,12 @@
 This section explains how to use  main tasks for BiERapp:
 ### **Creating an account**
-To create a new account, you only have to click **sign in**. It will appear a new window and select **new account** where  you should fill some fields:  
+To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill some fields:  
 
 (images/registering.png)
 
 ### **User interface functionality**
+
+(images/funcionality.png)
 
 ### **Upload & manage**
 The **input** is a **VCF file**: individual VCF file for only one sample or multisample VCF file for several samples (families or group of cases /controls). [More information about Variant Calling Format.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
