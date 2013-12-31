@@ -12,7 +12,7 @@ Mother, father and  son are unaffected. Daughter is affected, so it was included
 ![ped file](images/ped.png)
 
 ###  BiERapp input:
-A multi-sample VCF file.
+[A multi-sample VCF file.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41) (When having only one sample the input is an individual VCF file).
 
 ### Two steps:
    - Uploading multi-sample VCF file in BiERapp.
