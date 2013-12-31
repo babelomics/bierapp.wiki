@@ -21,6 +21,8 @@ There are several filters to define the best strategy of variant selection. It i
    - **Some chromosomes**: 4,5,8 
  - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
  - **Stats**. This filter shows several ways of selecting by **allele frequency**, **genotype frequency**, **number of mendelian errors**, **presence of indel**, **% cases or control for dominant/recessive inheritance**.  BiERapp also manages efficiently missing values. 
+
+(images/stats.png)
  - **Samples**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. We only have to select the possible genotypes for each sample:
  - **Control**. This filter is based on known population frequencies
  - **Effect**.
