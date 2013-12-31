@@ -24,6 +24,7 @@ There are several filters to define the best strategy of variant selection. It i
 
 (images/stats.png)
  - **Samples**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. We only have to select the possible genotypes for each sample:
+(images/samples.png)
  - **Control**. This filter is based on known population frequencies
  - **Effect**.
    - **Predicted pathologic effect**:
