@@ -1,5 +1,8 @@
 This section explains how to use  main tasks for BiERapp:
 ### **Creating an account**
+To create a new account, you only have to click **sign in**. It will appear a new window and select **new account** where  you should fill some fields:  
+
+(images/registering.png)
 
 ### **User interface functionality**
 
