@@ -1,4 +1,4 @@
-===== 1000 Genomes example =====
+# 1000 Genomes example
 
 **BierApp** includes an example based on 1000 Genomes data.
 
@@ -10,7 +10,8 @@ A multi-sample VCF file was prepared and 1000 variants of the family  were rando
  
 Mother, father and  son are unaffected. Daughter is affected, so it was included a mutation  for her: TC / C in the position  chr11: 61724448 (this deletion is causing a frame-shift).
 
-{{:ped.png?400|}}\\
+![ped](wiki/ped.png)
+\\
 \\
 
 ===BierApp input:===
@@ -25,4 +26,3 @@ A multi-sample VCF file.
    - **Summary**: global statistics and a graphical representation for consequence type.
    - **Variants and effects**: detected variants and its effects for all samples. 
    - **Genome viewer**: selected variants can be visualized from this genome browser
-
