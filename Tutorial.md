@@ -1,8 +1,4 @@
-This section explains how to use  main tasks for BiERapp:
-### **Creating an account**
-To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill some fields:  
-
-![registering](images/registering.png)
+This section explains how to use BiERapp. 
 
 ### **User interface functionality**
 On the top of home page, there are two information options about BiERapp: _documentation_ and _tutorial_.  
@@ -56,3 +52,12 @@ Clicking  drop down buttons, it is possible order this information for any of th
    - **Genome viewer**. Selected variants can be visualized from our genome browser:
 
 ![genome viewer](images/genome_viewer.png)
+
+### **Creating an account**
+In addition to run occasional sessions you can have an account in BiERapp. It is free. Once your account is created you can log in into a private session. All the jobs you run will be saved there and will appear in the next session.
+
+To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields:  
+
+![registering](images/registering.png)
+
+
