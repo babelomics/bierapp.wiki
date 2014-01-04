@@ -20,7 +20,8 @@ Most of the available tools cover the primary analysis (QC, alignment, and varia
 
 ## Tutorial
 In the [Tutorial](wiki/tutorial) you will learn how to use BierApp web application. Tutorial covers main functionalities such as:
-* Creating an account.
 * User interface functionality.
 * BiERapp inputs and outputs.
 * Filtering options.
+* Creating an account.
+
