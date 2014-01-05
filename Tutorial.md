@@ -44,8 +44,8 @@ There are several filters to define the best strategy of variant selection. It i
 
 ![summary](images/summary.png)
    - **Variants and effects**. Detected variants and its effects for all samples. 
-     - _Variant information_. BiERApp shows detailed information for each variant: controls [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency), SNP id, [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html),....   
-Clicking  drop down buttons, it is possible order this information for any of this variables and adding  information for new variables. 
+     - _Variant information_. BiERApp shows detailed information for each variant: controls [MAF](http://en.wikipedia.org/wiki/Minor_allele_frequency), [SNP id](http://www.ncbi.nlm.nih.gov/SNP/), [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html), [SIFT](http://sift.jcvi.org/), [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html),....   
+Clicking  drop down buttons, it is possible order this information for any of these variables and adding  information for new variables. 
 ![variant info](images/variant_info.png)
      - _Effect information_ for each variant:
 ![effect info](images/variant_effect.png)
@@ -59,5 +59,4 @@ In addition to run occasional sessions you can have an account in BiERapp. It is
 To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields:  
 
 ![registering](images/registering.png)
-
 
