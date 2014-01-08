@@ -20,6 +20,7 @@ For example, we want to detect recessive variants (mother, father and son are un
    - **Samples**. Here we define the genotype for each sample: father (NA19661), mother (NA19660) and son ( NA19685)  are **0/1**;   daughter (NA19600) is **1/1**.
 BiERapp detects the simulated mutation previously (TC / C in the position  chr11: 61724448) and describe its effects. From **Genome Viewer** is possible to visualize detected  variants.
 
+![bierapp_example](images/bierapp_example.png)
 
 ### BiERapp outputs:
    - **Summary**: global statistics and a graphical representation for consequence type.
