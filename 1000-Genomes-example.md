@@ -18,7 +18,7 @@
 For example, we want to detect recessive variants (mother, father and son are unaffected; daughter is affected) in the chromosome 11, so these are the **filtering options**:
    - **Region**. We include the chromosome of interest:  11. 
    - **Samples**. Here we define the genotype for each sample: father (NA19661), mother (NA19660) and son ( NA19685)  are **0/1**;   daughter (NA19600) is **1/1**.
-BiERapp detects the simulated mutation previously (TC / C in the position  chr11: 61724448) and describe its effects. From **Genome Viewer** is possible to visualize this variant.
+BiERapp detects the simulated mutation previously (TC / C in the position  chr11: 61724448) and describe its effects. From **Genome Viewer** is possible to visualize detected  variants.
 
 
 ### BiERapp outputs:
