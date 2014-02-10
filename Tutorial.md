@@ -9,7 +9,10 @@ After logging in, job names can be visualized on the right of main page and clic
 ### **Upload & manage**
 The **input** is a **VCF file**: individual VCF file for only one sample or multisample VCF file for several samples (families or group of cases /controls). 
 
-From HPG Variant includes VCF management tools tool is possible to manage [More information about Variant Calling Format.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
+[[http://www.opencb.org/subprojects/variant|HPG Variant]] includes  tools to manage VCF files:
+merging several VCF files in an only multisample VCF, splittint one into several files and retrieving statistics related to variants and samples.
+
+[More information about Variant Calling Format.](http://www.1000genomes.org/wiki/Analysis/Variant%20Call%20Format/vcf-variant-call-format-version-41)
 ###
 
 
