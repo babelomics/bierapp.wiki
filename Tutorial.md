@@ -6,7 +6,7 @@ After logging in, job names can be visualized on the right of main page and clic
 
 ![functionality](images/funcionality.png)
 
-### **Upload & manage**
+### **Uploade**
 The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
 
 [HPG Variant] (http://www.opencb.org/subprojects/variant) includes  tools to manage VCF files:
