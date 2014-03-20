@@ -62,3 +62,6 @@ To create a new account, you only have to click **sign in**. It will appear a ne
 
 ![registering](images/registering.png)
 
+
+### **Contact**
+To report an error or suggestion, please contact us at: babelomics@cipf.es
