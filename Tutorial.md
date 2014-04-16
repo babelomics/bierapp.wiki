@@ -24,17 +24,22 @@ merging several VCF files in an only multisample VCF, splitting one into several
 ### Filtering options:
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
 
-![filters](images/filters.png)
+![filters](images/allfilters.png)
+
  - **Region**. Several possibilities to define a region:
    - _Only one chromosomal region_: 1:1-10000000  
    - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
    - _Some chromosomes_(separated by comma): 4,5,8 
  - **Gene**. Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
- - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_.  We only have to select the possible genotypes for each sample:
+ - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
 
 ![samples](images/samples.png)
- - **MAF**. This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/):
- - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). 
+ - **MAF**(http://en.wikipedia.org/wiki/Minor_allele_frequency). This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/), including several subpopulations:
+
+![filters](images/populations.png)
+
+
+ - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select _Non synonymous codon_ but it is possible uncheck or selecting several effects at the same time.
 
 
 
@@ -56,9 +61,13 @@ Clicking  drop down buttons, it is possible order this information for any of th
 ![genome viewer](images/genome_viewer.png)
 
 ### **Creating an account**
+
 In addition to run occasional sessions you can have an account in BiERapp. It is free. Once your account is created you can log in into a private session. All the jobs you run will be saved there and will appear in the next session.
 
 To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields:  
 
 ![registering](images/registering.png)
 
+
+### **Contact**
+To report an error or suggestion, please contact us at: babelomics@cipf.es
