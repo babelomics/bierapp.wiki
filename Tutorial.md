@@ -39,7 +39,7 @@ There are several filters to define the best strategy of variant selection. It i
 ![filters](images/populations.png)
 
 
- - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select "Non synonymous codon" but it is possible uncheck or selecting several effects at the same time.
+ - **Effect**. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). By default is select _Non synonymous codon_ but it is possible uncheck or selecting several effects at the same time.
 
 
 
@@ -61,6 +61,7 @@ Clicking  drop down buttons, it is possible order this information for any of th
 ![genome viewer](images/genome_viewer.png)
 
 ### **Creating an account**
+
 In addition to run occasional sessions you can have an account in BiERapp. It is free. Once your account is created you can log in into a private session. All the jobs you run will be saved there and will appear in the next session.
 
 To create a new account, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields:  
