@@ -28,3 +28,5 @@ In the [Tutorial](wiki/tutorial) you will learn how to use BierApp web applicati
 ## Contact
 To report an error or suggestion, please contact us at: babelomics@cipf.es
 
+## Citation
+_A web-based interactive framework to assist in the prioritization of disease candidate genes in whole-exome sequencing studies. _ Alejandro Aleman; Francisco Garcia-Garcia; Francisco Salavert; Ignacio Medina; Joaquin Dopazo. Nucleic Acids Research 2014; doi: 10.1093/nar/gku407
