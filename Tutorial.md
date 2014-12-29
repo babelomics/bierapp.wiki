@@ -34,7 +34,7 @@ There are several filters to define the best strategy of variant selection. It i
  - **Segregation**. This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
 
 ![samples](images/samples.png)
- - **MAF**(http://en.wikipedia.org/wiki/Minor_allele_frequency). This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/), including several subpopulations:
+ - **[MAF]**(http://en.wikipedia.org/wiki/Minor_allele_frequency). This filter is based on known population frequencies: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) and [1000 Genomes](http://www.1000genomes.org/), including several subpopulations:
 
 ![filters](images/populations.png)
 
