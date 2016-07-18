@@ -23,9 +23,14 @@ From _My Data_ or from _Study Browser_ you can:
 
 ![bierapp_indexing](images/new/bierapp_indexing.png)
 
+
 ### How does BiERapp work?:
    - After uploading VCF file, BiERapp detects variants for all samples.
+   - You can select one or more samples in READY status to see them in Variant Browser.
+![bierapp_login](images/new/bierapp_variantBrowser.png)
+
    - Initial results show the whole set of variants. This is a general first view of detected variants. Next step for  each user is defining his own strategy of filtering according to his interests.
+![bierapp_login](images/new/bierapp_result.png)
 
 
 ### Filtering options:
