@@ -3,11 +3,11 @@ BiERapp is an interactive web application for assisting in gene prioritization i
 This section explains how to use  main tasks for **BiERapp**:
  - On the right top of home page, there are two buttons _Login_ and _Sign up_, and a help option that contains: _documentation_ and _tutorial_.
 
-![bierapp_login](images/new/bierapp-login.png)
+![bierapp_login](images/new/bierapp_login.png)
 
 - After logging in, other options can be visualized on the top of main page.
 
-![bierapp_home](images/new/bierapp-home.png)
+![bierapp_home](images/new/bierapp_home.png)
 
  - To create a new account in BiERapp, you only have to click **sign in**. It will appear a new window where you can select **new account** and fill in some fields.
 It is free. Once your account is created you can log in into a private session. All the jobs you run and all the panels you create will be saved there and will appear in the next session.
@@ -19,9 +19,9 @@ From _My Data_ or from _Study Browser_ you can:
 - Create a Study
 - Upload Files: The input is a **VCF file**: **individual VCF** file for only one sample or **multisample VCF** file for several samples (families or group of cases /controls). 
 
-![bierapp_upload](images/new/bierapp-upload.png)
+![bierapp_upload](images/new/bierapp_upload.png)
 
-![bierapp_indexing](images/new/bierapp-indexing.png)
+![bierapp_indexing](images/new/bierapp_indexing.png)
 
 ### How does BiERapp work?:
    - After uploading VCF file, BiERapp detects variants for all samples.
