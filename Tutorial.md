@@ -53,6 +53,8 @@ There are several filters to define the best strategy of variant selection. It i
 + ESP 6500: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) 
 + ExAC: [Exome Aggregation Consortium] (http://exac.broadinstitute.org/)
  - **Protein substitution scores**:
++ [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)
++ [SIFT](http://sift.jcvi.org/)
  - **Conservation**:
  - **Consequence types**: Effect. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). It is possible uncheck or selecting several effects at the same time. The terms are sorted by the [IMPACT] (http://www.ensembl.org/Help/Glossary?id=535) rating of the severity of the variant consequence (high, moderate, low or modifier).
  - **Gene ontology**:
