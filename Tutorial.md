@@ -38,6 +38,17 @@ From _My Data_ or from _Study Browser_ you can:
 ### Filtering options:
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
 
+ - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
+ - **Somatic**: You can choose Somatic or Germinal samples and search intersection.
+ - **Position**:
++ Region: Several possibilities to define a region:
+       - _Only one chromosomal region_: 1:1-10000000  
+       - _Several regions_ (separated by comma):  1:1-10000000, 2:1-10000000  
+       - _Some chromosomes_(separated by comma): 4,5,8 
++ Gene: Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
++ SNPId: Example: rs9988179,rs140361978 (separated by comma)
+ - **Type**: SNV, INDEL, CNV, MNV, SV
+
 
 
 
