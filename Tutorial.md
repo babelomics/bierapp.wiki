@@ -60,8 +60,8 @@ There are several filters to define the best strategy of variant selection. It i
 + PhastCons is a program for identifying evolutionarily conserved elements in a multiple alignment, given a phylogenetic tree.
 + PhyloP scores measure evolutionary conservation at individual alignment sites
  - **Consequence types**: Effect. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). It is possible uncheck or selecting several effects at the same time. The terms are sorted by the [IMPACT] (http://www.ensembl.org/Help/Glossary?id=535) rating of the severity of the variant consequence (high, moderate, low or modifier).
- - **Gene ontology**:
- - **Human Phenotype Ontology**:
+ - **Gene ontology**: [GO] (http://geneontology.org/)
+ - **Human Phenotype Ontology**: [HPO] (http://human-phenotype-ontology.github.io/)
 
 
 
