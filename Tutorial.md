@@ -34,6 +34,7 @@ From _My Data_ or from _Study Browser_ you can:
 
 ![bierapp_result](images/new/bierapp_result.png)
 
+Clicking  drop down buttons, it is possible order this information for any of these variables.
 
 ### Filtering options
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
@@ -109,5 +110,9 @@ Under the table of variants you can find more information about a selected varia
 
 ![bierapp_popFreq](images/new/bierapp_popFreq.png)
 
+- Fourth tab shows the _Effect_ information for each variant:
 
+
+### **Contact**
+To report an error or suggestion, please contact us at: babelomics@cipf.es
 
