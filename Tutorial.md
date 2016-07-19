@@ -38,8 +38,14 @@ From _My Data_ or from _Study Browser_ you can:
 ### Filtering options:
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
 
- - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter).   We only have to select the possible genotypes for each sample:
+ - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter). We only have to select the possible genotypes for each sample.
+
+![bierapp_segregation](images/new/bierapp_segregation.png)
+
  - **Somatic**: You can choose Somatic or Germinal samples and search intersection.
+
+![bierapp_somatic](images/new/bierapp_somatic.png)
+
  - **Position**:
 + Region: Several possibilities to define a region:
        - _Only one chromosomal region_: 1:1-10000000  
@@ -47,21 +53,44 @@ There are several filters to define the best strategy of variant selection. It i
        - _Some chromosomes_(separated by comma): 4,5,8 
 + Gene: Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
 + SNPId: Example: rs9988179,rs140361978 (separated by comma)
+
+![bierapp_position](images/new/bierapp_position.png)
+
  - **Type**: SNV, INDEL, CNV, MNV, SV
+
+![bierapp_type](images/new/bierapp_type.png)
+
  - **Population frequencies**: This filter is based on known population frequencies, including several subpopulations:
 + 1000 Genomes Phase 3: [1000 Genomes](http://www.1000genomes.org/)
 + ESP 6500: [Exome Variant Server](http://evs.gs.washington.edu/EVS/) 
 + ExAC: [Exome Aggregation Consortium] (http://exac.broadinstitute.org/)
+
+![bierapp_freqs](images/new/bierapp_freqs.png)
+
  - **Protein substitution scores**:
 + [SIFT](http://sift.jcvi.org/)
 + [PolyPhen](http://genetics.bwh.harvard.edu/pph/index.html)
 + [CADD](http://cadd.gs.washington.edu/)
+
+![bierapp_scores](images/new/bierapp_scores.png)
+
  - **Conservation**: Set pathogenicity thresholds.
 + PhastCons is a program for identifying evolutionarily conserved elements in a multiple alignment, given a phylogenetic tree.
 + PhyloP scores measure evolutionary conservation at individual alignment sites
+
+![bierapp_Conservation](images/new/bierapp_Conservation.png)
+
  - **Consequence types**: Effect. Selecting one or multiple [consequence type](http://www.ensembl.org/info/genome/variation/predicted_data.html). It is possible uncheck or selecting several effects at the same time. The terms are sorted by the [IMPACT] (http://www.ensembl.org/Help/Glossary?id=535) rating of the severity of the variant consequence (high, moderate, low or modifier).
+
+![bierapp_CT](images/new/bierapp_CT.png)
+
  - **Gene ontology**: [GO] (http://geneontology.org/)
+
+![bierapp_GO](images/new/bierapp_GO.png)
+
  - **Human Phenotype Ontology**: [HPO] (http://human-phenotype-ontology.github.io/)
+
+![bierapp_HPO](images/new/bierapp_HPO.png)
 
 
 
