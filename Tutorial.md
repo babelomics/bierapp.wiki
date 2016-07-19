@@ -97,5 +97,6 @@ There are several filters to define the best strategy of variant selection. It i
 
 Under the table of variants you can find more information about a selected variant.
 
+- First tab _Overview_ shows a graph about protein substitution scores and conservation scores.
 ![bierapp_overview](images/new/bierapp_overview.png)
 
