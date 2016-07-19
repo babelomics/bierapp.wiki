@@ -48,7 +48,15 @@ There are several filters to define the best strategy of variant selection. It i
 + Gene: Only variants for a group of genes. Example: BRCA2,PPL (separated by comma)
 + SNPId: Example: rs9988179,rs140361978 (separated by comma)
  - **Type**: SNV, INDEL, CNV, MNV, SV
-
+ - **Population frequencies**: This filter is based on known population frequencies, including several subpopulations:
++ 1000 Genomes Phase 3:
++ ESP 6500:
++ EXAC:
+ - **Protein substitution scores**:
+ - **Conservation**:
+ - **Consequence types**:
+ - **Gene ontology**:
+ - **Human Phenotype Ontology**:
 
 
 
