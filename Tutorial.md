@@ -98,5 +98,16 @@ There are several filters to define the best strategy of variant selection. It i
 Under the table of variants you can find more information about a selected variant.
 
 - First tab _Overview_ shows a graph about protein substitution scores and conservation scores.
+
 ![bierapp_overview](images/new/bierapp_overview.png)
+
+- Second tab _Genomic context_ shows the Genome Viewer. 
+
+![bierapp_gv](images/new/bierapp_gv.png)
+
+- Third tab _Pop.Frequencies_ shows all frequencies asociated to the selected variant, in table format and in graph format. 
+
+![bierapp_popFreq](images/new/bierapp_popFreq.png)
+
+
 
