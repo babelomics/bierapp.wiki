@@ -13,7 +13,7 @@ This section explains how to use  main tasks for **BiERapp**:
 It is free. Once your account is created you can log in into a private session. All the jobs you run and all the panels you create will be saved there and will appear in the next session.
  - We'll see the different functionalities of the tool.
 
-### **Loading Samples**
+### Loading Samples
 From _My Data_ or from _Study Browser_ you can:
 - Create a Project
 - Create a Study
@@ -24,7 +24,7 @@ From _My Data_ or from _Study Browser_ you can:
 ![bierapp_indexing](images/new/bierapp_indexing.png)
 
 
-### How does BiERapp work?:
+### How does BiERapp work?
    - After uploading VCF file, BiERapp detects variants for all samples.
    - You can select one or more samples in READY status to see them in Variant Browser.
 
@@ -35,7 +35,7 @@ From _My Data_ or from _Study Browser_ you can:
 ![bierapp_result](images/new/bierapp_result.png)
 
 
-### Filtering options:
+### Filtering options
 There are several filters to define the best strategy of variant selection. It is possible to choose one or several filtering options at the same time: 
 
  - **Segregation**: This intuitive filter that allows reproducing any familiar pedigree with any inheritance model. Also case-control or sporadic de novo mutational diseases can be analysed in this framework. BiERapp also manages efficiently _missing values_ (by default BiERapp shows variants with 0 missing values for genotypes, but you can modify this parameter). We only have to select the possible genotypes for each sample.
@@ -93,5 +93,9 @@ There are several filters to define the best strategy of variant selection. It i
 ![bierapp_HPO](images/new/bierapp_HPO.png)
 
 
+### Variant Data
 
+Under the table of variants you can find more information about a selected variant.
+
+![bierapp_overview](images/new/bierapp_overview.png)
 
