@@ -21,6 +21,8 @@ From _My Data_ or from _Study Browser_ you can:
 
 ![bierapp_upload](images/new/bierapp_upload.png)
 
+You must click in Upload button and a new window will open. You can choose a VCF file and wait to finish the validation. If there is no errors in your file,then you can click in Upload and the VCF will load and begin automatic indexing. If there are one or more errors can not load the file, you must correct the errors shown in errors tab. If there is more than hundred errors, validation is stopped automatically. There is also a stop button and a revalidate button.
+
 ![bierapp_indexing](images/new/bierapp_indexing.png)
 
 
