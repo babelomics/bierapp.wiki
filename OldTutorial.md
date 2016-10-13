@@ -1,4 +1,4 @@
-This section explains how to use BiERapp. 
+This section explains how to use [BiERapp](http://bierapp.babelomics.org/old). 
 
 ### **User interface functionality**
 On the top of home page, there are two information options about BiERapp: _documentation_ and _tutorial_.  
