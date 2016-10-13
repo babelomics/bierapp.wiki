@@ -1,4 +1,4 @@
 * [[1000-Genomes-example]]
 * [[Tutorial]]
-* [[OldTutorial]]
+* See also the [[OldTutorial]]
 
